@@ -1,12 +1,14 @@
+
+
 export default function Profile(){
     return(
-        <img 
-        scr="gegeo.jpeg"
+        <img
+        src="/gegeo.jpeg"
         alt="minha foto"
         style={{
             width:'400px',
             height:'400px',
-            marginBotton:'20px',
+            marginBottom:'20px',
             borderRadius:'50%',
             objectFit:'cover'
         }}
